@@ -19,11 +19,16 @@ author_profile: true
 }
 
 .entry-date {
-  position: absolute;
-  left: 0;
-  top: 0;
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
+}
+
+@supports selector(:has(*)) {
+  .entry-date {
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
 }
 
 .light-text {
