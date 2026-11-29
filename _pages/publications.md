@@ -14,7 +14,7 @@ author_profile: true
 
 .page__content ul:has(> li .entry-date) > li {
   position: relative;
-  padding-left: 5.5em;
+  padding-left: 4.8em;
   margin-left: 0;
 }
 
@@ -173,7 +173,7 @@ Tao Wang, **Kean Chen**, Weiyao Lin, John See, Zenghui Zhang, Qian Xu, Xia Jia
 - <span class="light-text entry-date">2022-02</span> **Automatic Test Pattern Generation for Robust Quantum Circuit Testing**  
 **Kean Chen**, Mingsheng Ying  
 &emsp; *ACM Transactions on Design Automation of Electronic Systems (TODAES), 2024*  
-<span class="light-text">[[pdf]](/publications/Automatic_Test_Pattern_Generation_for_Robust_Quantum_Circuit_Testing.pdf), &middot; [[arXiv]](https://arxiv.org/abs/2202.10697)</span>
+<span class="light-text">[[pdf]](/publications/Automatic_Test_Pattern_Generation_for_Robust_Quantum_Circuit_Testing.pdf) &middot; [[arXiv]](https://arxiv.org/abs/2202.10697)</span>
 
 - <span class="light-text entry-date">2021-10</span> **End-to-End Video Instance Segmentation via Spatial-Temporal Graph Neural Networks**  
 Tao Wang, Ning Xu, **Kean Chen**, Weiyao Lin  
@@ -198,7 +198,7 @@ Zhiming Chen, **Kean Chen**, Weiyao Lin, John See, Hui Yu, Yan Ke, Cong Yang
 - <span class="light-text entry-date">2019-04</span> **Towards Accurate One-Stage Object Detection with AP-Loss**  
 **Kean Chen**, Jianguo Li, Weiyao Lin, John See, Ji Wang, Lingyu Duan, Zhibo Chen, Changwei He, Junni Zou  
 &emsp; *CVPR 2019*  
-<span class="light-text">[[pdf]](/publications/Towards_Accurate_One-Stage_Object_Detection_with_AP-Loss.pdf), [[arXiv]](https://arxiv.org/abs/1904.06373)</span>
+<span class="light-text">[[pdf]](/publications/Towards_Accurate_One-Stage_Object_Detection_with_AP-Loss.pdf) &middot; [[arXiv]](https://arxiv.org/abs/1904.06373)</span>
 
 
 ## Talks
