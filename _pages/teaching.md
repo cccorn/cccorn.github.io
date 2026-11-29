@@ -38,11 +38,11 @@ author_profile: true
 </style>
 
 - <span class="light-text entry-date">Fall 2025</span> **Quantum Error Correction**  
-  Graduate course, *University of Pennsylvania*  
+  Graduate course, University of Pennsylvania  
   Instructor (co-taught with Prof. [Gushu Li](https://sites.google.com/view/gushuli))  
   Topics: stabilizer formalism; topological codes; fault-tolerant quantum computation  
 
 - <span class="light-text entry-date">Spring 2023</span> **Discrete Mathematics**  
-  Undergraduate course, *University of Chinese Academy of Sciences*  
+  Undergraduate course, University of Chinese Academy of Sciences  
   Teaching assistant  
   Topics: first-order logic; set theory; graph theory; combinatorics
