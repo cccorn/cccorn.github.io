@@ -37,12 +37,12 @@ author_profile: true
 }
 </style>
 
-- <span class="light-text entry-date">Fall 2025</span> **Topics on Quantum Error Correction**  
-  University of Pennsylvania  
-  Co-taught with Prof. [Gushu Li](https://sites.google.com/view/gushuli)  
+- <span class="light-text entry-date">Fall 2025</span> **Quantum Error Correction**  
+  Graduate course, *University of Pennsylvania*  
+  Instructor (co-taught with Prof. [Gushu Li](https://sites.google.com/view/gushuli))  
   Topics: stabilizer formalism; topological codes; fault-tolerant quantum computation  
 
 - <span class="light-text entry-date">Spring 2023</span> **Discrete Mathematics**  
-  University of Chinese Academy of Sciences  
-  Teaching Assistant (Instructor: Prof. [Yangjia Li](https://dblp.org/pid/51/10827.html))  
+  Undergraduate course, *University of Chinese Academy of Sciences*  
+  Teaching assistant  
   Topics: first-order logic; set theory; graph theory; combinatorics
