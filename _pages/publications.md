@@ -6,6 +6,26 @@ author_profile: true
 ---
 
 <style>
+.page__content ul:has(> li .entry-date) {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+.page__content ul:has(> li .entry-date) > li {
+  position: relative;
+  padding-left: 5.5em;
+  margin-left: 0;
+}
+
+.entry-date {
+  position: absolute;
+  left: 0;
+  top: 0;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
 .light-text {
   font-weight: 300;
   color: #666;
@@ -23,10 +43,10 @@ author_profile: true
 ## Research Papers
 <span class="light-text">Listed by release date</span>
 
-- **Quantum channel tomography: optimal bounds in the near-boundary regime**  
+- <span class="light-text entry-date">2026-11</span> **Quantum channel tomography: optimal bounds in the near-boundary regime**  
 **Kean Chen**, Aadil Oufkir  
 &emsp; Manuscript  
-<span class="light-text">Released: 2026-11 &middot; [[pdf]](/publications/Quantum_channel_tomography_optimal_bounds_in_the_near-boundary_regime.pdf) &middot; [[arXiv]](https://arxiv.org/abs/2611.03639)</span>
+<span class="light-text">[[pdf]](/publications/Quantum_channel_tomography_optimal_bounds_in_the_near-boundary_regime.pdf) &middot; [[arXiv]](https://arxiv.org/abs/2611.03639)</span>
 
   <details class="light-text pub-details">
   <summary>AI use disclosure</summary>
