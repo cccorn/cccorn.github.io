@@ -14,8 +14,16 @@ author_profile: true
 
 .page__content ul:has(> li .entry-date) > li {
   position: relative;
-  padding-left: 8em;
+  padding-left: 7em;
   margin-left: 0;
+}
+
+.page__content li:has(.entry-date.entry-date-short) {
+  padding-left: 3.8em;
+}
+
+.page__content li:has(.entry-date.entry-date-long) {
+  padding-left: 7em;
 }
 
 .entry-date {
@@ -35,27 +43,22 @@ author_profile: true
 [Download CV (PDF)](/CV_Kean_Chen.pdf) &middot; <span class="light-text">Last updated: 2026-11</span>
 
 ## Education
-- <span class="light-text entry-date">2024</span> **Ph.D. in Computer Science and Technology**  
+- <span class="light-text entry-date entry-date-short">2024</span> **Ph.D. in Computer Science and Technology**  
   Institute of Software, Chinese Academy of Sciences, Beijing, China  
   Advisor: Prof. [Mingsheng Ying](https://profiles.uts.edu.au/Mingsheng.Ying)
-
-- <span class="light-text entry-date">2020</span> **M.Eng. in Electronic and Communication Engineering**  
+- <span class="light-text entry-date entry-date-short">2020</span> **M.Eng. in Electronic and Communication Engineering**  
   Department of Electronic Engineering, Shanghai Jiao Tong University, Shanghai, China  
   Advisor: Prof. [Weiyao Lin](https://weiyaolin.github.io)
-
-- <span class="light-text entry-date">2017</span> **B.Eng. in Information Engineering**  
+- <span class="light-text entry-date entry-date-short">2017</span> **B.Eng. in Information Engineering**  
   Department of Electronic Engineering, Shanghai Jiao Tong University, Shanghai, China
-
-- <span class="light-text entry-date">2013</span> **High School Diploma**  
+- <span class="light-text entry-date entry-date-short">2013</span> **High School Diploma**  
   Yali High School, Changsha, China
 
-
 ## Experience
-- <span class="light-text entry-date">2024&ndash;present</span> **Postdoctoral Researcher**  
+- <span class="light-text entry-date entry-date-long">2024&ndash;present</span> **Postdoctoral Researcher**  
   University of Pennsylvania, Philadelphia, USA  
   Advisors: Prof. [Gushu Li](https://sites.google.com/view/gushuli) and Prof. [Steve Zdancewic](https://www.cis.upenn.edu/~stevez)
-
-- <span class="light-text entry-date">2018&ndash;2019</span> **Research Intern**  
+- <span class="light-text entry-date entry-date-long">2018&ndash;2019</span> **Research Intern**  
   Tencent YouTu Lab, Shanghai, China
 
 ## Academic Service
