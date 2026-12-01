@@ -95,7 +95,7 @@ Mingsheng Ying, Zhicheng Zhang, **Kean Chen**
 
 - <span class="light-text entry-date">2026-04</span> **Quantum channel tomography: optimal bounds and a Heisenberg-to-classical phase transition**  
 **Kean Chen**, Filippo Girardi, Aadil Oufkir, Nengkun Yu, Zhicheng Zhang  
-&emsp; *FOCS 2026*  
+&emsp; *FOCS 2026* & *QIP 2027*  
 <span class="light-text">[[pdf]](/publications/Quantum_channel_tomography_optimal_bounds_and_a_Heisenberg_to_classical_phase_transition.pdf) &middot; [[arXiv]](https://arxiv.org/abs/2604.17369)</span>  
 <span class="light-text">This paper subsumes prior preprints [*arXiv:2512.13614 (2025)*](https://arxiv.org/abs/2512.13614), [*arXiv:2601.04180 (2026)*](https://arxiv.org/abs/2601.04180), [*arXiv:2601.10683 (2026)*](https://arxiv.org/abs/2601.10683)</span>
 
