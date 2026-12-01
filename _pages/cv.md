@@ -45,7 +45,7 @@ author_profile: true
 }
 </style>
 
-[Download CV (PDF)](/CV_Kean_Chen.pdf) &middot; <span class="light-text">Last updated: 2026-11</span>
+[Download CV (PDF)](/CV_Kean_Chen.pdf) &middot; <span class="light-text">Last updated: 2026-12</span>
 
 ## Education
 - <span class="light-text entry-date entry-date-short">2024</span> **Ph.D. in Computer Science and Technology**  
