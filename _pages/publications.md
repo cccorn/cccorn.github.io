@@ -95,7 +95,7 @@ Mingsheng Ying, Zhicheng Zhang, **Kean Chen**
 
 - <span class="light-text entry-date">2026-04</span> **Quantum channel tomography: optimal bounds and a Heisenberg-to-classical phase transition**  
 **Kean Chen**, Filippo Girardi, Aadil Oufkir, Nengkun Yu, Zhicheng Zhang  
-&emsp; *FOCS 2026* & *QIP 2027*  
+&emsp; *FOCS 2026*, *QIP 2027*  
 <span class="light-text">[[pdf]](/publications/Quantum_channel_tomography_optimal_bounds_and_a_Heisenberg_to_classical_phase_transition.pdf) &middot; [[arXiv]](https://arxiv.org/abs/2604.17369)</span>  
 <span class="light-text">This paper subsumes prior preprints [*arXiv:2512.13614 (2025)*](https://arxiv.org/abs/2512.13614), [*arXiv:2601.04180 (2026)*](https://arxiv.org/abs/2601.04180), [*arXiv:2601.10683 (2026)*](https://arxiv.org/abs/2601.10683)</span>
 
@@ -142,7 +142,7 @@ Yuhao Liu, Shuohao Ping, Junyu Zhou, Ethan Decker, Justin Kalloor, Mathias Weide
 
 - <span class="light-text entry-date">2025-05</span> **Simultaneous Estimation of Nonlinear Functionals of a Quantum State**  
 **Kean Chen**, Qisheng Wang, Zhan Yu, Zhicheng Zhang  
-&emsp; *IEEE Transactions on Information Theory (T-IT), 2026 & AQIS 2025*  
+&emsp; *AQIS 2025*, *IEEE Transactions on Information Theory (2026)*  
 <span class="light-text">[[pdf]](/publications/Simultaneous_estimation_of_nonlinear_functionals_of_a_quantum_state.pdf) &middot; [[arXiv]](https://arxiv.org/abs/2505.16715)</span>
 
 - <span class="light-text entry-date">2025-05</span> **Improved Sample Upper and Lower Bounds for Trace Estimation of Quantum State Powers**  
@@ -157,17 +157,17 @@ Yuhao Liu, Shuohao Ping, Junyu Zhou, Ethan Decker, Justin Kalloor, Mathias Weide
 
 - <span class="light-text entry-date">2024-04</span> **Local Test for Unitarily Invariant Properties of Bipartite Quantum States**  
 **Kean Chen**, Qisheng Wang, Zhicheng Zhang  
-&emsp; *IEEE Transactions on Information Theory (T-IT), 2026*  
+&emsp; *IEEE Transactions on Information Theory (2026)*  
 <span class="light-text">[[pdf]](/publications/Local_Test_for_Unitarily_Invariant_Properties_of_Bipartite_Quantum_States.pdf) &middot; [[arXiv]](https://arxiv.org/abs/2404.04599)</span>
 
 - <span class="light-text entry-date">2023-02</span> **Spatio-Temporal Point Process for Multiple Object Tracking**  
 Tao Wang, **Kean Chen**, Weiyao Lin, John See, Zenghui Zhang, Qian Xu, Xia Jia  
-&emsp; *IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 2023*  
+&emsp; *IEEE Transactions on Neural Networks and Learning Systems (2023)*  
 <span class="light-text">[[pdf]](/publications/Spatio-Temporal_Point_Process_for_Multiple_Object_Tracking.pdf) &middot; [[arXiv]](https://arxiv.org/abs/2302.02444)</span>
 
 - <span class="light-text entry-date">2022-12</span> **Unitarity Estimation for Quantum Channels**  
 **Kean Chen**, Qisheng Wang, Peixun Long, Mingsheng Ying  
-&emsp; *IEEE Transactions on Information Theory (T-IT), 2023*  
+&emsp; *IEEE Transactions on Information Theory (2023)*  
 <span class="light-text">[[pdf]](/publications/Unitarity_estimation_for_quantum_channels.pdf) &middot; [[arXiv]](https://arxiv.org/abs/2212.09319)</span>
 
 - <span class="light-text entry-date">2022-06</span> **VeriQBench: A Benchmark for Multiple Types of Quantum Circuits**  
@@ -177,7 +177,7 @@ Tao Wang, **Kean Chen**, Weiyao Lin, John See, Zenghui Zhang, Qian Xu, Xia Jia
 
 - <span class="light-text entry-date">2022-02</span> **Automatic Test Pattern Generation for Robust Quantum Circuit Testing**  
 **Kean Chen**, Mingsheng Ying  
-&emsp; *ACM Transactions on Design Automation of Electronic Systems (TODAES), 2024*  
+&emsp; *ACM Transactions on Design Automation of Electronic Systems (2024)*  
 <span class="light-text">[[pdf]](/publications/Automatic_Test_Pattern_Generation_for_Robust_Quantum_Circuit_Testing.pdf) &middot; [[arXiv]](https://arxiv.org/abs/2202.10697)</span>
 
 - <span class="light-text entry-date">2021-10</span> **End-to-End Video Instance Segmentation via Spatial-Temporal Graph Neural Networks**  
@@ -187,12 +187,12 @@ Tao Wang, Ning Xu, **Kean Chen**, Weiyao Lin
 
 - <span class="light-text entry-date">2021-03</span> **Quantum Algorithm for Fidelity Estimation**  
 Qisheng Wang, Zhicheng Zhang, **Kean Chen**, Ji Guan, Wang Fang, Junyi Liu, Mingsheng&nbsp;Ying  
-&emsp; *IEEE Transactions on Information Theory (T-IT), 2023*  
+&emsp; *IEEE Transactions on Information Theory (2023)*  
 <span class="light-text">[[pdf]](/publications/Quantum_Algorithm_for_Fidelity_Estimation.pdf) &middot; [[arXiv]](https://arxiv.org/abs/2103.09076)</span>
 
 - <span class="light-text entry-date">2020-08</span> **AP-Loss for Accurate One-Stage Object Detection**  
 **Kean Chen**, Weiyao Lin, Jianguo Li, John See, Ji Wang, Junni Zou  
-&emsp; *IEEE Transactions on Pattern Analysis and Machine Intelligence (T-PAMI), 2021*  
+&emsp; *IEEE Transactions on Pattern Analysis and Machine Intelligence (2021)*  
 <span class="light-text">[[pdf]](/publications/AP-Loss_for_Accurate_One_Stage_Object_Detection.pdf) &middot; [[arXiv]](https://arxiv.org/abs/2008.07294)</span>
 
 - <span class="light-text entry-date">2020-07</span> **PIoU Loss: Towards Accurate Oriented Object Detection in Complex Environments**  
